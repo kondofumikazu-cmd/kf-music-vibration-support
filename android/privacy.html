@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>KF Music Vibration for Android | プライバシーポリシー / Privacy policy</title>
+  <link rel="canonical" href="https://kondofumikazu-cmd.github.io/kf-music-vibration-support/android/privacy.html">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --paper: #fafbf9;
+      --text: #182834;
+      --subtle: #42576a;
+      --accent: #005d58;
+      --tint: #e3f2ec;
+      --line: #afc6c2;
+      --focus: #903500;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --paper: #101b21;
+        --text: #edf4f6;
+        --subtle: #c1d1da;
+        --accent: #85e0ce;
+        --tint: #183831;
+        --line: #546e71;
+        --focus: #ffbf87;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: auto;
+      max-width: 48rem;
+      padding: clamp(1rem, 4vw, 2.25rem);
+      color: var(--text);
+      background: var(--paper);
+      font: 1.0625rem/1.8 system-ui, sans-serif;
+      overflow-wrap: anywhere;
+    }
+    header { padding-top: 1rem; }
+    .name { font-weight: 750; color: var(--accent); }
+    .updated { font-size: .95rem; color: var(--subtle); }
+    h1, h2, h3 { margin: 0; line-height: 1.4; text-wrap: balance; }
+    h1 { margin: .65rem 0; font-size: clamp(1.65rem, 5vw, 2.35rem); }
+    h1 span { display: block; font-size: .8em; }
+    h2 { font-size: 1.5rem; }
+    h3 { font-size: 1.22rem; margin-top: 1.85rem; }
+    p, ul { margin: .75rem 0; }
+    ul { padding-inline-start: 1.3em; }
+    li + li { margin-top: .75rem; }
+    a { color: var(--accent); text-underline-offset: .2em; text-decoration-thickness: .09em; }
+    a:focus-visible { outline: .18rem solid var(--focus); outline-offset: .22rem; }
+    nav { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; margin: 1rem 0; }
+    nav a, .contact, .top { display: inline-block; min-height: 2.8rem; padding-block: .5rem; font-weight: 650; }
+    article { border-top: 1px solid var(--line); padding: 2rem 0; }
+    article:lang(en) { line-height: 1.65; }
+    .summary { background: var(--tint); padding: 1rem 1.15rem; border-inline-start: .25rem solid var(--accent); }
+    @media print {
+      :root { --paper: white; --text: black; --subtle: #333; --accent: #163f40; --tint: white; }
+      body { font-size: 11pt; padding: 0; }
+      nav, .top { display: none; }
+      h2, h3 { break-after: avoid; }
+      article:lang(en) { break-before: page; }
+      .contact::after { content: " (" attr(href) ")"; font-weight: 400; }
+    }
+  </style>
+</head>
+<body>
+  <header id="top" tabindex="-1">
+    <div class="name" lang="en">KF Music Vibration · Android</div>
+    <h1>プライバシーポリシー<span lang="en">Privacy policy</span></h1>
+    <p class="updated">更新日 / <span lang="en">Last updated</span> · <time datetime="2026-12-19">2026-12-19</time><br>
+      アプリのバージョン / <span lang="en">App version</span> 1.0.0 · <bdi>jp.kf.musictouch</bdi></p>
+    <nav aria-label="言語を選択 / Choose a language">
+      <a href="#ja" hreflang="ja">日本語</a>
+      <a href="#en" lang="en" hreflang="en">English</a>
+    </nav>
+  </header>
+  <main>
+    <article id="ja" lang="ja" aria-labelledby="ja-title" tabindex="-1">
+      <h2 id="ja-title">Android 版での情報の取り扱い</h2>
+      <p class="summary"><strong>KF Music Vibration は端末内で音楽を解析し、音に合わせた振動を作ります。</strong>
+        アカウント登録は不要です。アプリはインターネット通信の権限を持たず、音楽や個人情報を開発者に送信しません。広告の表示や利用者の追跡も行いません。</p>
+
+      <h3>曲の選択とアクセス権限</h3>
+      <ul>
+        <li><strong>「ファイルから選ぶ」</strong>では、Android のファイル選択画面で指定した音源を読み取り、アプリ専用の保存領域にコピーします。端末の音楽一覧へのアクセスを許可しなくても利用できます。</li>
+        <li><strong>「端末の音楽から選ぶ」</strong>では、音楽へのアクセス許可を求めます。Android 13 以降では音声ファイルの読み取り、Android 12L 以前では共有ストレージの読み取りに対する権限です。曲の一覧表示、検索、フォルダ分けのため、曲名、アーティスト名、長さ、ファイル名、保存場所、曲の識別子、保護の有無を読み取ります。検索は端末内で行います。</li>
+      </ul>
+      <p>端末の音楽一覧から選んだ曲は、音源をコピーせず、元のファイルを開くための参照を保存します。選択した曲を解析・再生するときや、前回の曲を起動時に復元するときに元のファイルを読み取ります。</p>
+      <p>アクセス許可は、Android の設定で本アプリの「権限」を開いて取り消せます。許可を取り消すと参照先の曲を開けなくなることがあります。取り消しても、取り込み済みのコピーや保存した曲の情報は削除されません。</p>
+
+      <h3>端末に保存する内容と利用目的</h3>
+      <p>曲を再び開くために、曲名、長さ、登録日時、曲や音声トラックの識別子を保存します。重複やファイルの変更、破損を調べるため、ファイルの内容から計算した照合用の値も保存します。</p>
+      <p>再解析を減らし、再生に合わせて振動を出すため、音の波形と振動データを保存します。振動の強さ、種類、タイミングの調整は曲ごとに保存します。消音設定と最後に開いた曲の識別子も端末に保存します。</p>
+      <p>アプリは Android の自動バックアップを無効に設定し、クラウドバックアップと端末間転送の対象からアプリのファイルと設定を除外するよう指定しています。この指定は取り込み元のファイルには適用されません。</p>
+
+      <h3>再生中に Android が扱う情報</h3>
+      <p>画面を消した後も再生と振動を続けるため、Android のメディア再生サービス、振動機能、端末のスリープを制御する機能を使います。音声の出力先が変わったときに一時停止するため、接続中の出力機器の識別子を再生サービスの動作中に確認します。</p>
+      <p>Android のメディア操作機能に曲名、再生状態、再生位置などが渡ります。端末の設定によっては、通知、ロック画面、接続機器やメディア操作を許可されたアプリにこれらの情報が表示されることがあります。</p>
+
+      <h3>保存期間と削除方法</h3>
+      <p>保存した曲に自動削除の期限はありません。「保存した曲」で対象の曲を長押しして「削除」を選び、確認します。長押しの代わりに、左にスワイプしても操作できます。右から左に読む言語では、右にスワイプします。その登録、曲ごとの設定、波形、振動データ、アプリに取り込んだコピーが削除されます。元のファイルは残ります。同じ曲をコピーと参照の両方で登録した場合は、それぞれの登録を削除してください。</p>
+      <p>処理の中断などで一時ファイルが残った場合は、次の起動時に削除を試みます。アプリ内のデータと設定をまとめて消すには、Android の設定で本アプリのストレージを消去するか、アプリをアンインストールします。外部サービスや別のアプリにあるデータには影響しません。</p>
+
+      <h3>外部のアプリとお問い合わせ</h3>
+      <p>別のプレーヤーで曲を開く操作を選ぶと、Android を通じてそのプレーヤーに選んだ曲の読み取りを許可します。ファイル選択時に利用するクラウドなどのファイル提供元は、音源の取得に通信を使うことがあります。外部プレーヤーやファイル提供元には、それぞれのプライバシーポリシーが適用されます。</p>
+      <p>このページは GitHub Pages で公開しています。独自のアクセス解析や広告はありません。GitHub はセキュリティのため、閲覧時の IP アドレスを記録・保存します。詳細は <a href="https://docs.github.com/ja/site-policy/privacy-policies/github-general-privacy-statement">GitHub のプライバシーに関する声明</a>をご覧ください。</p>
+      <p>下のサポートページの連絡先は Android 版でも共通です。動作については端末の機種と Android のバージョンをお知らせください。メールで問い合わせると、送信者のアドレス、本文、添付した内容が開発者に届きます。音楽ファイルやパスワードは送らないでください。プライバシーや問い合わせ内容の削除についても、同じ窓口にご相談ください。</p>
+      <p><a class="contact" href="https://kondofumikazu-cmd.github.io/kf-music-vibration-support/#contact" hreflang="ja" rel="noreferrer">開発者に問い合わせる（外部サイト）</a></p>
+      <a class="top" href="#top">ページの先頭へ</a>
+    </article>
+
+    <article id="en" lang="en" aria-labelledby="en-title" tabindex="-1">
+      <h2 id="en-title">How the Android app handles your information</h2>
+      <p class="summary"><strong>KF Music Vibration analyzes music on your device to create vibrations that match the sound.</strong>
+        You do not need an account. The app has no internet permission and sends no music or personal data to the developer. It has no ads and does not track you.</p>
+
+      <h3>Choosing songs and managing access</h3>
+      <ul>
+        <li><strong>Choose from Files</strong> uses the Android file picker. The app reads the file you select and copies it into its private storage. You can use this option without giving the app access to your music library.</li>
+        <li><strong>Choose music on this device</strong> asks for permission to read audio files on Android 13 or later, or shared storage on Android 12L or earlier. To list, search and group songs by folder, the app reads song titles, artists, durations, file names, storage locations, song identifiers and content protection flags. Searches run on your device.</li>
+      </ul>
+      <p>For songs you select from your device library, the app saves a reference to the original file without copying the audio. It reads that file for analysis and playback and when reopening your last selection at startup.</p>
+      <p>You can revoke access under Permissions for this app in Android settings. The app may then be unable to open songs linked to your library. Revoking access leaves imported copies and saved song information on your device.</p>
+
+      <h3>What the app stores and why</h3>
+      <p>To reopen songs, the app saves each song’s title, duration, date added, and song and audio track identifiers. It also saves values calculated from file contents to check for duplicates, changes and damage.</p>
+      <p>The app saves waveforms and vibration data to reuse previous analyses and synchronize vibrations with playback. It saves vibration strength, type and timing adjustments for each song. It also stores the mute setting and the identifier of the last song opened.</p>
+      <p>The app disables Android automatic backup and instructs Android to exclude its files and settings from cloud backups and device transfers. These settings do not apply to your original files.</p>
+
+      <h3>What Android handles during playback</h3>
+      <p>To continue playback and vibration with the screen off, the app uses Android’s media playback service, vibration features and controls that keep the device awake. While the service is running, it checks the identifiers of connected audio outputs to pause playback when the output changes.</p>
+      <p>Android media controls receive information such as the song title, playback status and position. Depending on your settings, this information may appear in notifications, on the lock screen, on connected devices or in apps allowed to control media.</p>
+
+      <h3>How long data is kept and how to delete it</h3>
+      <p>Saved songs have no automatic expiry date. In <strong>Saved songs</strong>, press and hold a song or swipe left on it (right in right-to-left languages), choose the delete option and confirm. This removes the entry, its settings, waveform, vibration data and any imported copy for that entry. The original file remains intact. If you saved both a copy and a library reference for the same song, remove each entry separately.</p>
+      <p>If an interruption leaves temporary files behind, the app tries to remove them the next time it starts. To remove all local app data and settings, clear the app’s storage in Android settings or uninstall the app. This does not delete information held by other apps or external services.</p>
+
+      <h3>Other apps and support</h3>
+      <p>If you choose to open a song in another player, Android gives that player permission to read the selected song. File providers such as cloud storage services may use the internet to retrieve a file you select. External players and file providers have their own privacy policies.</p>
+      <p>This page is hosted on GitHub Pages. It has no ads or custom analytics. GitHub logs and stores visitors’ IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> for details.</p>
+      <p>The contact on the support page also handles Android inquiries. For technical issues, please include your device model and Android version. If you email the developer, the developer receives your email address, message and any attachments. Please do not send music files or passwords. You can use the same contact for privacy questions or to request deletion of a support message.</p>
+      <p><a class="contact" href="https://kondofumikazu-cmd.github.io/kf-music-vibration-support/en/#contact" hreflang="en" rel="noreferrer">Contact the developer (external website)</a></p>
+      <a class="top" href="#top">Back to top</a>
+    </article>
+  </main>
+</body>
+</html>
